@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abi Lamichhane</title>
+  <meta name="description" content="Abi Lamichhane — Computer Science student at UT Dallas (minor in Accounting). Projects, experience and contact.">
+  <meta name="theme-color" content="#11110f">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abi Lamichhane">
+  <meta property="og:description" content="Computer Science student at UT Dallas. Software for real businesses.">
+  <meta property="og:url" content="https://abilamichhane.github.io/personal-portfolio-website/">
+  <meta property="og:image" content="https://abilamichhane.github.io/personal-portfolio-website/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+
+    <!-- ============ Sidebar / profile card ============ -->
+    <aside class="profile" aria-label="Profile">
+      <div class="profile-head">
+        <img class="avatar" src="assets/abi.jpg" alt="Portrait of Abi Lamichhane" width="360" height="360">
+        <div>
+          <h1 class="name">Abi Lamichhane</h1>
+          <p class="role">CS student · UT Dallas</p>
+        </div>
+      </div>
+
+      <dl class="facts">
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:abilamichhane08@gmail.com">abilamichhane08@gmail.com</a></dd>
+        </div>
+        <div>
+          <dt>Studying</dt>
+          <dd>B.S. Computer Science<br><span class="dim">Minor in Accounting</span></dd>
+        </div>
+        <div>
+          <dt>Based in</dt>
+          <dd>Dallas–Fort Worth, TX</dd>
+        </div>
+      </dl>
+
+      <div class="profile-links">
+        <a class="icon-link" href="https://www.linkedin.com/in/abi-lamichhane" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-1.75 3.4-1.75 3.6 0 4.24 2.2 4.24 5.07v6.18h-4v-5.48c0-1.3-.02-2.98-1.82-2.98-1.82 0-2.1 1.42-2.1 2.88v5.58h-4z"/></svg>
+        </a>
+        <a class="icon-link" href="https://github.com/abilamichhane" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="assets/Abi_Lamichhane_Resume.pdf" target="_blank" rel="noopener">
+          Résumé <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ============ Main panel ============ -->
+    <main class="panel">
+      <nav class="tabs" role="tablist" aria-label="Sections">
+        <button role="tab" id="tab-about" aria-controls="about" aria-selected="true">About</button>
+        <button role="tab" id="tab-experience" aria-controls="experience" aria-selected="false" tabindex="-1">Experience</button>
+        <button role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" tabindex="-1">Projects</button>
+        <button role="tab" id="tab-contact" aria-controls="contact" aria-selected="false" tabindex="-1">Contact</button>
+      </nav>
+
+      <!-- ---------- About ---------- -->
+      <section class="page" id="about" role="tabpanel" aria-labelledby="tab-about">
+        <header class="page-head">
+          <span class="kicker">01</span>
+          <h2>About</h2>
+        </header>
+
+        <!-- DRAFT BIO: replace with Abi's own words -->
+        <div class="prose">
+          <p class="lede">I study computer science at UT Dallas, with a minor in accounting. I like building software for real businesses, used by people who never think about software.</p>
+          <p>The first thing I shipped was <a href="#projects" data-goto="projects">ServiceFlow</a>, a React app for Eve Beauty Salon. Staff tap a service and its price goes straight to the register, with no typing and no mistakes at checkout. Since then I've been the IT and operations lead at a convenience store and part of a team building <a href="#projects" data-goto="projects">EventU</a>, an event platform for students.</p>
+          <p>Outside of class I'm a member of Phi Gamma Delta, and you'll find me working the window at Dutch Bros.</p>
+        </div>
+
+        <h3 class="sub">Toolkit</h3>
+        <div class="stack">
+          <div class="stack-row">
+            <span class="stack-label">Languages</span>
+            <ul class="chips"><li>Java</li><li>Python</li><li>JavaScript</li><li>C++</li><li>C</li><li>HTML/CSS</li></ul>
+          </div>
+          <div class="stack-row">
+            <span class="stack-label">Frameworks</span>
+            <ul class="chips"><li>React</li><li>Node.js</li><li>Spring Boot</li><li>Flask</li><li>PyTorch</li><li>Pandas</li></ul>
+          </div>
+          <div class="stack-row">
+            <span class="stack-label">Tools</span>
+            <ul class="chips"><li>Git &amp; GitHub</li><li>AWS</li><li>VS Code</li><li>Jupyter</li><li>Eclipse</li><li>SSDT</li><li>Figma</li></ul>
+          </div>
+        </div>
+
+        <h3 class="sub">Coursework</h3>
+        <p class="muted-line">Software Engineering · Machine Learning · Accounting · Calculus</p>
+      </section>
+
+      <!-- ---------- Experience ---------- -->
+      <section class="page" id="experience" role="tabpanel" aria-labelledby="tab-experience" hidden>
+        <header class="page-head">
+          <span class="kicker">02</span>
+          <h2>Experience</h2>
+        </header>
+
+        <ol class="ledger">
+          <li class="entry">
+            <div class="entry-top">
+              <h3>Broista <span class="at">at</span> Dutch Bros</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <time>May 2026 – now</time>
+            </div>
+            <p class="entry-place">Euless, TX</p>
+            <ul>
+              <li>Take orders at high volume and keep them accurate and the customer experience consistent during rushes.</li>
+            </ul>
+          </li>
+
+          <li class="entry">
+            <div class="entry-top">
+              <h3>IT &amp; Operations Lead <span class="at">at</span> Grab N Go</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <time>Jan – May 2026</time>
+            </div>
+            <p class="entry-place">Haltom City, TX</p>
+            <ul>
+              <li>Managed and maintained the point-of-sale systems. Made sure transactions were processed correctly and daily sales reports balanced.</li>
+              <li>Onboarded and trained new employees on store systems and procedures, so they got up to speed faster.</li>
+            </ul>
+          </li>
+
+          <li class="entry">
+            <div class="entry-top">
+              <h3>Software Developer Intern <span class="at">at</span> Eve Beauty Salon</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <time>Aug 2025 – Jan 2026</time>
+            </div>
+            <p class="entry-place">Irving, TX</p>
+            <ul>
+              <li>Built and deployed <a href="#projects" data-goto="projects">ServiceFlow</a>, a React web app to streamline salon operations and checkout.</li>
+              <li>Built a service-management interface where staff ring up a transaction in a single tap, which cut out manual price entry.</li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 class="sub">Education</h3>
+        <ol class="ledger">
+          <li class="entry">
+            <div class="entry-top">
+              <h3>The University of Texas at Dallas</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <time>Aug 2025 – now</time>
+            </div>
+            <p class="entry-place">B.S. Computer Science, Minor in Accounting</p>
+          </li>
+        </ol>
+
+        <h3 class="sub">Leadership</h3>
+        <ol class="ledger">
+          <li class="entry">
+            <div class="entry-top">
+              <h3>Member <span class="at">at</span> Phi Gamma Delta</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <time>Aug 2025 – now</time>
+            </div>
+            <p class="entry-place">Richardson, TX</p>
+            <ul>
+              <li>Help organize and lead campus-wide events, including philanthropy and social events.</li>
+              <li>Work with other members on community outreach and on leadership opportunities for underclassmen.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ---------- Projects ---------- -->
+      <section class="page" id="projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+        <header class="page-head">
+          <span class="kicker">03</span>
+          <h2>Projects</h2>
+        </header>
+
+        <div class="projects">
+          <!-- ServiceFlow -->
+          <article class="project">
+            <button class="project-open" data-dialog="dlg-serviceflow" aria-haspopup="dialog">
+              <figure class="mock mock-pos" aria-hidden="true">
+                <div class="mock-bar"><i></i><i></i><i></i><span>ServiceFlow</span></div>
+                <div class="pos-cats"><b class="on">Threading</b><b>Waxing</b><b>Haircuts</b><b>Color</b></div>
+                <div class="pos-rows">
+                  <div class="pos-row"><span>Eyebrows</span><em>+</em></div>
+                  <div class="pos-row hit"><span>Upper lip</span><em>✓</em></div>
+                  <div class="pos-row"><span>Full face</span><em>+</em></div>
+                </div>
+                <div class="pos-send">Sent to register <span>→</span></div>
+              </figure>
+              <div class="project-body">
+                <div class="project-meta"><span>2025</span><span>Solo</span></div>
+                <h3>ServiceFlow</h3>
+                <p>A salon service manager that sends prices to the register in one tap.</p>
+                <ul class="chips small"><li>React</li><li>JavaScript</li><li>POS</li></ul>
+              </div>
+            </button>
+          </article>
+
+          <!-- EventU -->
+          <article class="project">
+            <button class="project-open" data-dialog="dlg-eventu" aria-haspopup="dialog">
+              <figure class="mock mock-events" aria-hidden="true">
+                <div class="mock-bar"><i></i><i></i><i></i><span>EventU</span></div>
+                <div class="ev-tabs"><b>Browse</b><b class="on">My Events</b></div>
+                <div class="ev-list">
+                  <div class="ev"><span class="ev-date"><small>SEP</small>12</span><span class="ev-name">Hackathon kickoff</span><span class="ev-tag go">Going</span></div>
+                  <div class="ev"><span class="ev-date"><small>SEP</small>18</span><span class="ev-name">Org fair</span><span class="ev-tag go">Going</span></div>
+                  <div class="ev"><span class="ev-date"><small>SEP</small>21</span><span class="ev-name">Study night</span><span class="ev-tag ai">For you</span></div>
+                </div>
+              </figure>
+              <div class="project-body">
+                <div class="project-meta"><span>2025</span><span>Team</span></div>
+                <h3>EventU</h3>
+                <p>A full-stack app where students browse events, RSVP and get AI-sorted recommendations.</p>
+                <ul class="chips small"><li>Full-stack</li><li>AI</li><li>Figma</li></ul>
+              </div>
+            </button>
+          </article>
+        </div>
+        <p class="footnote">Previews are interface sketches. Screenshots coming soon.</p>
+      </section>
+
+      <!-- ---------- Contact ---------- -->
+      <section class="page" id="contact" role="tabpanel" aria-labelledby="tab-contact" hidden>
+        <header class="page-head">
+          <span class="kicker">04</span>
+          <h2>Contact</h2>
+        </header>
+
+        <p class="lede">Hiring for an internship, working on something interesting, or just want to talk? Email is the best way to reach me.</p>
+
+        <div class="email-card">
+          <a class="email-big" href="mailto:abilamichhane08@gmail.com">abilamichhane08@gmail.com</a>
+          <button class="btn btn-ghost" id="copy-email" type="button" data-email="abilamichhane08@gmail.com">Copy</button>
+        </div>
+
+        <ul class="contact-list">
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/abi-lamichhane" target="_blank" rel="noopener">in/abi-lamichhane ↗</a></li>
+          <li><span>GitHub</span><a href="https://github.com/abilamichhane" target="_blank" rel="noopener">@abilamichhane ↗</a></li>
+          <li><span>Résumé</span><a href="assets/Abi_Lamichhane_Resume.pdf" target="_blank" rel="noopener">PDF ↗</a></li>
+        </ul>
+      </section>
+
+      <footer class="foot">
+        <span>© <span id="year">2026</span> Abi Lamichhane</span>
+        <span>Dallas–Fort Worth, TX</span>
+      </footer>
+    </main>
+  </div>
+
+  <!-- ============ Project dialogs ============ -->
+  <dialog class="sheet" id="dlg-serviceflow" aria-labelledby="dlg-serviceflow-title">
+    <div class="sheet-inner">
+      <button class="sheet-close" type="button" aria-label="Close" data-close>×</button>
+      <p class="kicker">Solo project · Eve Beauty Salon · 2025</p>
+      <h3 id="dlg-serviceflow-title">ServiceFlow</h3>
+      <p class="lede">A React web app for running a salon's service menu and checkout, built solo from concept to deployment.</p>
+      <h4>What I built</h4>
+      <ul>
+        <li><strong>Service directory:</strong> threading, waxing, haircuts and coloring organized into categories that are easy to move through.</li>
+        <li><strong>One-tap checkout:</strong> picking a service pushes its price straight to the register. No manual entry and a faster checkout.</li>
+        <li><strong>UI for non-technical staff:</strong> a responsive, accessible interface that works for day-to-day use without training.</li>
+      </ul>
+      <h4>Stack</h4>
+      <ul class="chips small"><li>React</li><li>JavaScript</li><li>HTML/CSS</li></ul>
+      <!-- Add links when ready:
+      <div class="sheet-links">
+        <a class="btn" href="#" target="_blank" rel="noopener">Live demo ↗</a>
+        <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Code ↗</a>
+      </div> -->
+    </div>
+  </dialog>
+
+  <dialog class="sheet" id="dlg-eventu" aria-labelledby="dlg-eventu-title">
+    <div class="sheet-inner">
+      <button class="sheet-close" type="button" aria-label="Close" data-close>×</button>
+      <p class="kicker">Team project · 2025</p>
+      <h3 id="dlg-eventu-title">EventU</h3>
+      <p class="lede">A full-stack event management system for students. Browse what's happening on campus, RSVP and keep track of your plans.</p>
+      <h4>My part</h4>
+      <ul>
+        <li><strong>“My Events”:</strong> designed and built the personal view where users see and manage the events they're attending.</li>
+        <li><strong>AI sorting &amp; recommendations:</strong> integrated AI that sorts events automatically and suggests new ones, which helps students find events.</li>
+        <li><strong>Design:</strong> helped make the wireframes and a full user-journey workflow diagram in Figma.</li>
+      </ul>
+      <h4>Stack</h4>
+      <ul class="chips small"><li>Full-stack</li><li>AI</li><li>Figma</li></ul>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
